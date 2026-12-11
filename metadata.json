@@ -1,0 +1,6 @@
+{
+  "name": "Lumio",
+  "description": "All-in-one Android glassmorphism video player with Media3 playback, gesture controls, subtitles, audio EQ, video enhancements, media tools, and Cast/DLNA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
